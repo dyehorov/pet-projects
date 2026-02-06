@@ -1,5 +1,5 @@
 import styles from "./styles.module.css"
-import NavListItem from "./navListItem"
+import NavListItem from "./NavListItem"
 
 const navListItems = ["Home", "Blog", "Features", "Pricing", "Documentation"]
 

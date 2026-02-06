@@ -3,4 +3,5 @@
   display: flex;
   gap: 32px;
   margin-left: auto;
+  align-items: center;
 }

@@ -2,4 +2,18 @@
   list-style: none;
   display: flex;
   gap: 40px;
+  margin-left: 64px;
+}
+
+.navListItem > a {
+  color: #5e81fe;
+  font-size: 12px;
+  letter-spacing: 5%;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.navListItem > a:hover {
+  color: #3661ff;
 }
